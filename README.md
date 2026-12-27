@@ -24,5 +24,6 @@ Este repositorio organiza referencias y documentación. **No contiene copias de 
 - [Detección y respuesta defensiva](docs/DEFENSIVE-TOOLS-NOTES.md)
 - [Ingeniería inversa y análisis](docs/REVERSE-ENGINEERING-NOTES.md)
 - [Redes y diagnóstico](docs/NETWORK-TOOLS-NOTES.md)
+- [Matriz de compatibilidad y dependencias](docs/COMPATIBILITY-DEPENDENCY-MATRIX.md)
 
-Las notas reflejan una revisión documental y no certifican que las herramientas hayan sido instaladas, auditadas o aprobadas.
+Las notas reflejan revisiones documentales y no certifican que las herramientas hayan sido instaladas, auditadas o aprobadas.
