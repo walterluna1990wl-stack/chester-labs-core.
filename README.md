@@ -19,4 +19,10 @@ Este repositorio organiza referencias y documentación. **No contiene copias de 
 - No publicar credenciales, datos personales ni material privado.
 
 ## Documentación
-Ver [Inventario de herramientas](docs/INVENTARIO-HERRAMIENTAS.md).
+- [Inventario de herramientas](docs/INVENTARIO-HERRAMIENTAS.md)
+- [Forense digital](docs/DIGITAL-FORENSICS-NOTES.md)
+- [Detección y respuesta defensiva](docs/DEFENSIVE-TOOLS-NOTES.md)
+- [Ingeniería inversa y análisis](docs/REVERSE-ENGINEERING-NOTES.md)
+- [Redes y diagnóstico](docs/NETWORK-TOOLS-NOTES.md)
+
+Las notas reflejan una revisión documental y no certifican que las herramientas hayan sido instaladas, auditadas o aprobadas.
